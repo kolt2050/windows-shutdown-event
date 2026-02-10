@@ -1,0 +1,6 @@
+.agent/
+bin/
+obj/
+build_log.txt
+*.user
+.vs/
